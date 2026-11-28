@@ -53,6 +53,7 @@ en: &DEFAULT_EN
   author_employer            : "Paris hospitals (6-month rotations)"
   view_page_source           : "View page source"
   hosted_location              : "Hosted in France"
+  font_label                 : "Font:"
 en-US:
   <<: *DEFAULT_EN
 en-CA:
@@ -160,6 +161,7 @@ fr: &DEFAULT_FR
   author_employer            : "Hôpitaux parisiens (par semestre)"
   view_page_source           : "Voir le code source"
   hosted_location              : "Hébergé en France"
+  font_label                 : "Police :"
 fr-FR:
   <<: *DEFAULT_FR
 fr-BE:
