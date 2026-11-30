@@ -65,6 +65,8 @@ redirect_from:
 
 
 # Internships & Experience
+* *[French Society of Anaesthesia and Intensive Care](https://sfar.org/) datathon*, with [InterHop](https://interhop.org/), Paris, France - 2026
+    * In charge of AI within the organizing team: design and management of an AI backend (>50 participants, multi-GPU LLM and RAG)
 * *NeuroSpin*, UNICOG team of Prof. Stanislas DEHAENE, subteam led by Prof. Béchir JARRAYA, Gif-sur-Yvette, France - 2022
     * Master's internship: Computational modeling of consciousness states via fMRI, Python library development, Machine learning, High-dimensional data clustering
 * *Dartmouth College (Ivy League)*, Prof. Chris AMOS, Hanover, NH, USA - 2015

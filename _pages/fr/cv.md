@@ -61,6 +61,8 @@ redirect_from:
 
 
 # Stages & Expériences
+* *Datathon de la [Société Française d'Anesthésie et de Réanimation](https://sfar.org/)*, avec [InterHop](https://interhop.org/), Paris, France - 2026
+    * Responsable du volet IA de l'équipe d'organisation : conception et gestion d'un backend d'IA (>50 participants, LLM et RAG sur multi-GPU)
 * *NeuroSpin*, équipe UNICOG du Pr Stanislas DEHAENE, sous-équipe dirigée par le Pr Béchir JARRAYA, Gif-sur-Yvette, France - 2022
     * Stage de M1 : Modélisation computationnelle des états de conscience via IRMf, développement de bibliothèques Python, apprentissage automatique, clustering de données de haute dimension
 * *Dartmouth College (Ivy League)*, Pr Chris AMOS, Hanover, NH, USA - 2015
