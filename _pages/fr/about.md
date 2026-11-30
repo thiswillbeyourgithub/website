@@ -6,6 +6,12 @@ lang: fr
 permalink: /fr/about
 ---
 
+> *JE PRENDS L’ENGAGEMENT SOLENNEL de consacrer ma vie au service de l’humanité;*
+>
+> *JE PARTAGERAI mes connaissances médicales au bénéfice du patient et pour les progrès des soins de santé;*
+>
+> [Déclaration de Genève de l'AMM](https://www.wma.net/fr/policies-post/declaration-de-geneve/)
+
 {% include french_translation_disclaimer.md %}
 
 Cette page est une introduction informelle à qui je suis et ce que je fais.
@@ -55,6 +61,7 @@ En ce moment, je suis particulièrement intéressé par les approches [big data]
 
 *Sans ordre particulier :*
 
+- La [Déclaration de Genève](https://fr.wikipedia.org/wiki/D%C3%A9claration_de_Gen%C3%A8ve), la version moderne du serment médical.
 - L'[innovation frugale](https://fr.wikipedia.org/wiki/Innovation_frugale). L'idée que des personnes [agiles](https://fr.wikipedia.org/wiki/M%C3%A9thode_agile) et polyvalentes puissent parfois construire des choses utiles avec peu de moyens.
 - La médecine. À la fois pour aider les autres et pour [mieux se connaitre](https://fr.wikipedia.org/wiki/Gnothi_seauton). Et parce qu'être auprès de mes patients est quelque chose que j'adore vraiment !
 - Les logiciels/matériels [open source](https://en.wikipedia.org/wiki/Free_and_open-source_software) ([y compris ce site web](https://github.com/thiswillbeyourgithub/website)). Je fais partie d'[InterHop](https://interhop.org/nous/) (et suis aussi donateur !).

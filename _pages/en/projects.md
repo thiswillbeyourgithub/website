@@ -9,6 +9,12 @@ redirect_from:
     - /projects
 ---
 
+> *I SOLEMNLY PLEDGE to dedicate my life to the service of humanity;*
+>
+> *I WILL SHARE my medical knowledge for the benefit of the patient and the advancement of healthcare;*
+>
+> [WMA Declaration of Geneva](https://www.wma.net/policies-post/wma-declaration-of-geneva/)
+
 In this page, you can read the exhaustive list of coding projects I've created over the years. It's quite long so use the table of content below to browse.
 
 A word before you scroll:

@@ -6,6 +6,12 @@ author_profile: true
 lang: fr
 ---
 
+> *JE PRENDS L’ENGAGEMENT SOLENNEL de consacrer ma vie au service de l’humanité;*
+>
+> *JE PARTAGERAI mes connaissances médicales au bénéfice du patient et pour les progrès des soins de santé;*
+>
+> [Déclaration de Genève de l'AMM](https://www.wma.net/fr/policies-post/declaration-de-geneve/)
+
 {% include french_translation_disclaimer.md %}
 
 Sur cette page, vous pouvez lire la liste exhaustive des projets de programmation que j'ai créés au fil des années. Elle est assez longue, utilisez donc la table des matières ci-dessous pour naviguer.

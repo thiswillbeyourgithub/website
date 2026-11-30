@@ -8,6 +8,12 @@ redirect_from:
     - /about
 ---
 
+> *I SOLEMNLY PLEDGE to dedicate my life to the service of humanity;*
+>
+> *I WILL SHARE my medical knowledge for the benefit of the patient and the advancement of healthcare;*
+>
+> [WMA Declaration of Geneva](https://www.wma.net/policies-post/wma-declaration-of-geneva/)
+
 This page is an informal introduction to me and what I'm up to.
 
 A more formal introduction is at [CV](../en/cv).
@@ -55,6 +61,7 @@ Right now I'm particularly interested in what [big data](https://en.wikipedia.or
 
 *In no particular order:*
 
+- The [Declaration of Geneva](https://en.wikipedia.org/wiki/Declaration_of_Geneva), the modern version of the physician's oath.
 - [Frugal innovation](https://en.wikipedia.org/wiki/Frugal_innovation). The idea that small, [agile](https://en.wikipedia.org/wiki/Agile_software_development), multitasking people can occasionally build useful things with limited means.
 - Medicine. Both to help others and to [know thyself](https://en.wikipedia.org/wiki/Know_thyself). And because being with my patients is something I absolutely love!
 - [Open source](https://en.wikipedia.org/wiki/Free_and_open-source_software) software/hardware ([including this very website](https://github.com/thiswillbeyourgithub/website)). I am part of [InterHop](https://interhop.org/nous/) (and donator as well!).
