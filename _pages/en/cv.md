@@ -74,7 +74,7 @@ redirect_from:
 # Skills
 ## Computer Science
 * **AI** LLM (pytorch, scikit-learn, huggingface, ...), agents (LangChain, DIY), interpretability (*representation engineering*), embedding-based search (RAG, wdoc), image generation, ASR/STT *finetuning* and training-dataset creation, optimizations for offline medical inference
-* **Speech recognition** openly released [UltiMed](https://github.com/UltiMed-Org), a French medical speech dataset and a Parakeet-v3 finetune trained on it with a single consumer GPU, optimized for offline use on CPU in the browser
+* **Clinical tooling** contributed to open, offline speech recognition for French medical dictation ([UltiMed](https://github.com/UltiMed-Org), [Plumed](https://plumed.fr/)), with the aim of reducing documentation time without sending patient audio to third parties
 * **Machine Learning and big data** PCA, T-SNE, UMAP, TFIDF, numpy, pandas, regexp, complexity, optimization
 * **Unix proficiency** (GNU/Linux, OSX), system administration (remote server management and self hosting, deployment), algorithmic complexity, advanced shell concepts (zsh/bash) and regexp, user interfaces (WebUI/GUI/CLI), vi/vim/neovim, Web development
 * **Collaboration software proficiency** git, Jupyter Notebook, markdown

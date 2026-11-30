@@ -70,7 +70,7 @@ redirect_from:
 # Compétences
 ## Informatiques
 * **IA** LLM (pytorch, scikit-learn, huggingface, ...), agents (LangChain, DIY), interprétabilité (*representation engineering*), recherche par *embeddings* (RAG, wdoc), génération d'images, *finetuning* ASR/STT et création de jeux de données d'entraînement, optimisations pour l'inférence médicale hors ligne
-* **Reconnaissance vocale** publication en libre accès d'[UltiMed](https://github.com/UltiMed-Org), un jeu de données de parole médicale française et un affinage de Parakeet-v3 entraîné dessus avec un seul GPU grand public, optimisé pour un usage hors ligne sur CPU dans un navigateur
+* **Outils cliniques** contribution à une reconnaissance vocale libre et hors ligne pour la dictée médicale en français ([UltiMed](https://github.com/UltiMed-Org), [Plumed](https://plumed.fr/)), dans le but de réduire le temps de rédaction sans envoyer l'audio des patients à des tiers
 * **Machine Learning et big data** PCA, T-SNE, UMAP, TFIDF, numpy, pandas, regexp, complexité, optimisation
 * **Environnement Unix** (GNU/Linux, OSX), administration système (gestion de serveurs distants et auto-hébergement, déploiement), complexité algorithmique, notions avancées du shell (zsh/bash) et regexp, interfaces utilisateur (WebUI/GUI/CLI), vi/vim/neovim, développement Web
 * **Logiciels de collaboration** git, Jupyter Notebook, markdown
