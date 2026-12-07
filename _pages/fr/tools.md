@@ -37,6 +37,10 @@ Sur cette page, j'essaie de garder une trace des ressources qui peuvent être ut
 
     <a href="https://drugsmap.olicorne.org/#dmcat=antipsychotic_atypical,antipsychotic_conventional&dmmkt=0&dmtgt=aadc,comt,d1,d2,d3,d4,d5,dat,mao_b,vmat2,ache,bche,m1,m2,m3,m4,m5,nachr_a4b2,nachr_a7,h1,h2,h3,h4"><img alt="capture de DrugsMap" src="{{ base_path }}/images/drugsmap.fr.png" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/thiswillbeyourgithub/neurarium/refs/heads/main/public/drugs-map/screenshot.fr.png';"></a>
 
+  - J'ai fait le [planificateur de sevrage](https://neurarium.olicorne.org/taper), à partir des données de [neurarium](https://neurarium.olicorne.org/?lang=fr), pour proposer des plans d'arrêt progressif d'un psychotrope, chaque palier baissant d'autant l'occupation modélisée des récepteurs, avec les comprimés et gouttes vendus en France. [Instance publique](https://neurarium.olicorne.org/taper), [code source](https://github.com/thiswillbeyourgithub/neurarium/blob/main/public/taper/README.fr.md).
+
+    <a href="https://neurarium.olicorne.org/taper#tpd=citalopram&tpdose=40"><img alt="capture du planificateur de sevrage" src="{{ base_path }}/images/taper.fr.png" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/thiswillbeyourgithub/neurarium/refs/heads/main/public/taper/screenshot.fr.png';"></a>
+
 - J'ai fait [WebSend](https://websend.olicorne.org) pour numériser des documents sans scanner à plat : ouvrez la page sur votre téléphone et sur l'ordinateur, et la photo passe directement de l'un à l'autre, chiffrée de bout en bout. [Instance publique](https://websend.olicorne.org), [code source](https://github.com/thiswillbeyourgithub/WebSend).
 
 - Sur [pdf.olicorne.org](https://pdf.olicorne.org) j'héberge des outils PDF (rotation, suppression de pages, découpage, fusion, reconnaissance de texte, etc.) qui tournent entièrement dans votre navigateur : votre PDF n'atteint jamais un serveur. Il s'agit d'une instance de [BentoPDF](https://github.com/alam00000/bentopdf).
