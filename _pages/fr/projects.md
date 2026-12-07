@@ -25,7 +25,7 @@ Mes dépôts de code sont actuellement hébergés sur [github](https://github.co
 
 [![(Cliquez ici si ca ne charge pas)](https://gstats.olicorne.org)](https://uncached.gstats.olicorne.org)
 
-*Nombre de projets individuels sur cette page : 136*
+*Nombre de projets individuels sur cette page : 137*
 
 *Certains de mes projets sont également publiés sur [PyPI](https://pypi.org/user/thiswillbeyourgithub/), totalisant plus de 7k téléchargements par mois (en mars 2026).*
 
@@ -70,7 +70,11 @@ Mes dépôts de code sont actuellement hébergés sur [github](https://github.co
 
 ## Médecine / Science Informatique / Gros projets
 {: #larger-projects}
-*25 projets jusqu'à présent*
+*26 projets jusqu'à présent*
+- [BFCRS in GIFs](https://bushfrancis.olicorne.org) : Un aide-mémoire visuel non officiel de l'échelle de catatonie de Bush-Francis, pour celles et ceux qui ont déjà vu les vidéos de formation de l'Université de Rochester, avec de courtes boucles sous-titrées en anglais et en français (instance publique gratuite sur [bushfrancis.olicorne.org](https://bushfrancis.olicorne.org), [code source](https://github.com/thiswillbeyourgithub/catatogif)).
+
+    <a href="https://bushfrancis.olicorne.org"><img alt="capture de BFCRS in GIFs" src="{{ base_path }}/images/bushfrancis.fr.webp"></a>
+
 - [neurarium](https://neurarium.olicorne.org/?lang=fr) : Un effort pour transformer les connaissances en neurosciences en données structurées, avec une visionneuse intuitive, où chaque entrée (région, voie, récepteur, médicament) porte sa source et son niveau de vérification (instance publique gratuite sur [neurarium.olicorne.org](https://neurarium.olicorne.org/?lang=fr), [code source](https://github.com/thiswillbeyourgithub/neurarium)).
 
     <a href="https://neurarium.olicorne.org/?lang=fr"><img alt="capture de neurarium" src="{{ base_path }}/images/neurarium.webp" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/thiswillbeyourgithub/neurarium/refs/heads/main/docs/images/preview.webp';"></a>

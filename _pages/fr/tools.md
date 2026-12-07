@@ -88,6 +88,9 @@ Sur cette page, j'essaie de garder une trace des ressources qui peuvent être ut
 - [Calcul du QTc](https://www.psychopharma.fr/qtc) sur [PsychoPharma.fr](https://www.psychopharma.fr).
 - [Calcul de la charge anticholinergique (ACBcalc)](https://www.acbcalc.com/).
 - Pour la catatonie, j'ai trouvé très utiles les [vidéos de la BFCRS (Bush-Francis Catatonia Rating Scale)](https://www.urmc.rochester.edu/psychiatry/divisions/collaborative-care-and-wellness/bush-francis-catatonia-rating-scale/bfcrs) de l'Université de Rochester : chaque item de l'échelle est illustré par une vidéo, ce qui rend les signes bien plus faciles à reconnaître.
+  - J'ai fait [BFCRS in GIFs](https://bushfrancis.olicorne.org) à partir de ces vidéos : de courtes boucles de chaque item avec les dialogues en sous-titres, pour vérifier un signe en un coup d'oeil. [Instance publique](https://bushfrancis.olicorne.org), [code source](https://github.com/thiswillbeyourgithub/catatogif).
+
+    <a href="https://bushfrancis.olicorne.org"><img alt="capture de BFCRS in GIFs" src="{{ base_path }}/images/bushfrancis.fr.webp"></a>
 
 # Clinique
 - Fiches de rappel du [Tutorat TECT](https://tutorat-tect.org/fiches-de-stage/), pratiques pour revoir les bases : [ECG](https://tutorat-tect.org/wp-content/uploads/fiches-stage/Fiche%20ECG.pdf) ([copie]({{ base_path }}/tutorat_TECT/Fiche%20ECG.pdf)), [radiologie thoracique](https://tutorat-tect.org/wp-content/uploads/fiches-stage/Fiche%20Radiologie%20Thoracique.pdf) ([copie]({{ base_path }}/tutorat_TECT/Fiche%20Radiologie%20Thoracique.pdf)), [biologie](https://tutorat-tect.org/wp-content/uploads/fiches-stage/Fiche%20Biologie.pdf) ([copie]({{ base_path }}/tutorat_TECT/Fiche%20Biologie.pdf)).
