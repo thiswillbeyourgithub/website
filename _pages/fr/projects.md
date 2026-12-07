@@ -71,7 +71,7 @@ Mes dépôts de code sont actuellement hébergés sur [github](https://github.co
 ## Médecine / Science Informatique / Gros projets
 {: #larger-projects}
 *27 projets jusqu'à présent*
-- [psymap](https://psymap.olicorne.org) : Retrouver le secteur de psychiatrie adulte et infanto-juvénile d'une adresse d'Île-de-France, avec les coordonnées du CMP, d'après les guides santé mentale du Psycom, et imprimer une fiche pour le patient (outil expérimental ; instance publique gratuite sur [psymap.olicorne.org](https://psymap.olicorne.org), [code source](https://github.com/thiswillbeyourgithub/psymap)).
+- [psymap](https://psymap.olicorne.org) : Retrouver le secteur de psychiatrie adulte et infanto-juvénile d'une adresse d'Île-de-France, avec les coordonnées du CMP, d'après les guides santé mentale du Psycom, et imprimer une fiche pour le patient (instance publique gratuite sur [psymap.olicorne.org](https://psymap.olicorne.org), [code source](https://github.com/thiswillbeyourgithub/psymap)).
 
     <a href="https://psymap.olicorne.org"><img alt="capture de psymap" src="{{ base_path }}/images/psymap.webp"></a>
 

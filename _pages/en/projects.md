@@ -72,7 +72,7 @@ My code repositories are currently hosted on [github](https://github.com/thiswil
 ## Medicine / Computer Science / Larger projects
 {: #larger-projects}
 *27 projects so far*
-- [psymap](https://psymap.olicorne.org): Find the adult and child psychiatric sector of an address in Île-de-France, with the contact details of the CMP, from the Psycom mental health guides, and print a sheet for the patient (experimental tool; free public instance at [psymap.olicorne.org](https://psymap.olicorne.org), [source code](https://github.com/thiswillbeyourgithub/psymap)).
+- [psymap](https://psymap.olicorne.org): Find the adult and child psychiatric sector of an address in Île-de-France, with the contact details of the CMP, from the Psycom mental health guides, and print a sheet for the patient (free public instance at [psymap.olicorne.org](https://psymap.olicorne.org), [source code](https://github.com/thiswillbeyourgithub/psymap)).
 
     <a href="https://psymap.olicorne.org"><img alt="psymap" src="{{ base_path }}/images/psymap.webp"></a>
 

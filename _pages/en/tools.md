@@ -38,7 +38,7 @@ On this page, I try to keep track of resources I think can be useful to psychiat
 
     <a href="https://neurarium.olicorne.org/taper#tpd=citalopram&tpdose=40"><img alt="Taper planner" src="{{ base_path }}/images/taper.en.png" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/thiswillbeyourgithub/neurarium/refs/heads/main/public/taper/screenshot.en.png';"></a>
 
-- I made [psymap](https://psymap.olicorne.org) to find the adult and child psychiatric sector of an address in Île-de-France, with the contact details of the CMP, from the [Psycom mental health guides](https://www.psycom.org/sorienter/les-guides-sante-mentale/), and print a sheet for the patient (experimental tool, always check the guide). [Public instance](https://psymap.olicorne.org), [source code](https://github.com/thiswillbeyourgithub/psymap).
+- I made [psymap](https://psymap.olicorne.org) to find the adult and child psychiatric sector of an address in Île-de-France, with the contact details of the CMP, from the [Psycom mental health guides](https://www.psycom.org/sorienter/les-guides-sante-mentale/), and print a sheet for the patient (always check the guide). [Public instance](https://psymap.olicorne.org), [source code](https://github.com/thiswillbeyourgithub/psymap).
 
   <a href="https://psymap.olicorne.org"><img alt="psymap" src="{{ base_path }}/images/psymap.webp"></a>
 
