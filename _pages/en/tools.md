@@ -38,6 +38,10 @@ On this page, I try to keep track of resources I think can be useful to psychiat
 
     <a href="https://neurarium.olicorne.org/taper#tpd=citalopram&tpdose=40"><img alt="Taper planner" src="{{ base_path }}/images/taper.en.png" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/thiswillbeyourgithub/neurarium/refs/heads/main/public/taper/screenshot.en.png';"></a>
 
+- I made [psymap](https://psymap.olicorne.org) to find the adult and child psychiatric sector of an address in Île-de-France, with the contact details of the CMP, from the [Psycom mental health guides](https://www.psycom.org/sorienter/les-guides-sante-mentale/), and print a sheet for the patient (experimental tool, always check the guide). [Public instance](https://psymap.olicorne.org), [source code](https://github.com/thiswillbeyourgithub/psymap).
+
+  <a href="https://psymap.olicorne.org"><img alt="psymap" src="{{ base_path }}/images/psymap.webp"></a>
+
 - I made [WebSend](https://websend.olicorne.org) to scan documents without a flatbed scanner: open the page on your phone and on the computer, and the photo transfers directly between the two, end-to-end encrypted. [Public instance](https://websend.olicorne.org), [source code](https://github.com/thiswillbeyourgithub/WebSend).
 
 - At [pdf.olicorne.org](https://pdf.olicorne.org) I host PDF tools (rotate, remove pages, split, merge, text recognition, etc.) that run entirely in your browser: your PDF never reaches a server. It is a [BentoPDF](https://github.com/alam00000/bentopdf) instance.

@@ -25,7 +25,7 @@ Mes dépôts de code sont actuellement hébergés sur [github](https://github.co
 
 [![(Cliquez ici si ca ne charge pas)](https://gstats.olicorne.org)](https://uncached.gstats.olicorne.org)
 
-*Nombre de projets individuels sur cette page : 137*
+*Nombre de projets individuels sur cette page : 138*
 
 *Certains de mes projets sont également publiés sur [PyPI](https://pypi.org/user/thiswillbeyourgithub/), totalisant plus de 7k téléchargements par mois (en mars 2026).*
 
@@ -70,7 +70,11 @@ Mes dépôts de code sont actuellement hébergés sur [github](https://github.co
 
 ## Médecine / Science Informatique / Gros projets
 {: #larger-projects}
-*26 projets jusqu'à présent*
+*27 projets jusqu'à présent*
+- [psymap](https://psymap.olicorne.org) : Retrouver le secteur de psychiatrie adulte et infanto-juvénile d'une adresse d'Île-de-France, avec les coordonnées du CMP, d'après les guides santé mentale du Psycom, et imprimer une fiche pour le patient (outil expérimental ; instance publique gratuite sur [psymap.olicorne.org](https://psymap.olicorne.org), [code source](https://github.com/thiswillbeyourgithub/psymap)).
+
+    <a href="https://psymap.olicorne.org"><img alt="capture de psymap" src="{{ base_path }}/images/psymap.webp"></a>
+
 - [BFCRS in GIFs](https://bushfrancis.olicorne.org) : Un aide-mémoire visuel non officiel de l'échelle de catatonie de Bush-Francis, pour celles et ceux qui ont déjà vu les vidéos de formation de l'Université de Rochester, avec de courtes boucles sous-titrées en anglais et en français (instance publique gratuite sur [bushfrancis.olicorne.org](https://bushfrancis.olicorne.org), [code source](https://github.com/thiswillbeyourgithub/catatogif)).
 
     <a href="https://bushfrancis.olicorne.org"><img alt="capture de BFCRS in GIFs" src="{{ base_path }}/images/bushfrancis.fr.webp"></a>

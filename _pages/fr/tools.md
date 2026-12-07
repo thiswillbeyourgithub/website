@@ -41,6 +41,10 @@ Sur cette page, j'essaie de garder une trace des ressources qui peuvent être ut
 
     <a href="https://neurarium.olicorne.org/taper#tpd=citalopram&tpdose=40"><img alt="capture du planificateur de sevrage" src="{{ base_path }}/images/taper.fr.png" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/thiswillbeyourgithub/neurarium/refs/heads/main/public/taper/screenshot.fr.png';"></a>
 
+- J'ai fait [psymap](https://psymap.olicorne.org) pour retrouver le secteur de psychiatrie adulte et infanto-juvénile d'une adresse d'Île-de-France, avec les coordonnées du CMP, d'après les [guides santé mentale du Psycom](https://www.psycom.org/sorienter/les-guides-sante-mentale/), et imprimer une fiche pour le patient (outil expérimental, à toujours vérifier dans le guide). [Instance publique](https://psymap.olicorne.org), [code source](https://github.com/thiswillbeyourgithub/psymap).
+
+  <a href="https://psymap.olicorne.org"><img alt="capture de psymap" src="{{ base_path }}/images/psymap.webp"></a>
+
 - J'ai fait [WebSend](https://websend.olicorne.org) pour numériser des documents sans scanner à plat : ouvrez la page sur votre téléphone et sur l'ordinateur, et la photo passe directement de l'un à l'autre, chiffrée de bout en bout. [Instance publique](https://websend.olicorne.org), [code source](https://github.com/thiswillbeyourgithub/WebSend).
 
 - Sur [pdf.olicorne.org](https://pdf.olicorne.org) j'héberge des outils PDF (rotation, suppression de pages, découpage, fusion, reconnaissance de texte, etc.) qui tournent entièrement dans votre navigateur : votre PDF n'atteint jamais un serveur. Il s'agit d'une instance de [BentoPDF](https://github.com/alam00000/bentopdf).

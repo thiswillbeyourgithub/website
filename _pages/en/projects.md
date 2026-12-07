@@ -26,7 +26,7 @@ My code repositories are currently hosted on [github](https://github.com/thiswil
 
 [![(click if this doesn't load)](https://gstats.olicorne.org)](https://uncached.gstats.olicorne.org)
 
-*Individual project count on this page: 137*
+*Individual project count on this page: 138*
 
 *Some of my projects are also published on [PyPI](https://pypi.org/user/thiswillbeyourgithub/), totaling more than 7k downloads per month (as of March 2026).*
 
@@ -71,7 +71,11 @@ My code repositories are currently hosted on [github](https://github.com/thiswil
 
 ## Medicine / Computer Science / Larger projects
 {: #larger-projects}
-*26 projects so far*
+*27 projects so far*
+- [psymap](https://psymap.olicorne.org): Find the adult and child psychiatric sector of an address in Île-de-France, with the contact details of the CMP, from the Psycom mental health guides, and print a sheet for the patient (experimental tool; free public instance at [psymap.olicorne.org](https://psymap.olicorne.org), [source code](https://github.com/thiswillbeyourgithub/psymap)).
+
+    <a href="https://psymap.olicorne.org"><img alt="psymap" src="{{ base_path }}/images/psymap.webp"></a>
+
 - [BFCRS in GIFs](https://bushfrancis.olicorne.org): An unofficial visual reminder of the Bush-Francis Catatonia Rating Scale for those who have already watched the University of Rochester training videos, with short subtitled loops in English and French (free public instance at [bushfrancis.olicorne.org](https://bushfrancis.olicorne.org), [source code](https://github.com/thiswillbeyourgithub/catatogif)).
 
     <a href="https://bushfrancis.olicorne.org"><img alt="BFCRS in GIFs" src="{{ base_path }}/images/bushfrancis.en.webp"></a>
