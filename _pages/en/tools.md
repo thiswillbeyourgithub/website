@@ -26,7 +26,7 @@ On this page, I try to keep track of resources I think can be useful to psychiat
 
 - I made [justelesRCP](https://justelesrcp.olicorne.org) to look up drug data faster: the official French RCP sheets (ANSM/BDPM/EMA open data, around 15,600 medications) as a fast, ad-free site with AI-based plain-language search. [Public instance](https://justelesrcp.olicorne.org), [source code](https://github.com/thiswillbeyourgithub/justelesRCP).
 
-- I made [neurarium](https://neurarium.olicorne.org/?lang=en), a 3D neuroanatomy atlas covering regions, projections, receptors, psychiatric drugs and their metabolism, with a provenance grade on every entry so you can tell what is solid and what is not. [Public instance](https://neurarium.olicorne.org/?lang=en), [source code](https://github.com/thiswillbeyourgithub/neurarium).
+- I made [neurarium](https://neurarium.olicorne.org/?lang=en), an effort to turn neuroscience knowledge into structured data with an intuitive viewer: regions, projections, receptors, psychiatric drugs and their metabolism, each entry carrying its source and how well it was checked. [Public instance](https://neurarium.olicorne.org/?lang=en), [source code](https://github.com/thiswillbeyourgithub/neurarium).
 
   <a href="https://neurarium.olicorne.org/?lang=en"><img alt="neurarium" src="{{ base_path }}/images/neurarium.webp" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/thiswillbeyourgithub/neurarium/refs/heads/main/docs/images/preview.webp';"></a>
 

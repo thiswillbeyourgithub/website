@@ -72,7 +72,7 @@ My code repositories are currently hosted on [github](https://github.com/thiswil
 ## Medicine / Computer Science / Larger projects
 {: #larger-projects}
 *25 projects so far*
-- [neurarium](https://neurarium.olicorne.org/?lang=en): A 3D, source-graded atlas linking brain anatomy, pathways, receptors and psychiatric drugs in one searchable model (free public instance at [neurarium.olicorne.org](https://neurarium.olicorne.org/?lang=en), [source code](https://github.com/thiswillbeyourgithub/neurarium)).
+- [neurarium](https://neurarium.olicorne.org/?lang=en): An effort to turn neuroscience knowledge into structured data with an intuitive viewer, where every entry (region, pathway, receptor, drug) carries its source and how well it was checked (free public instance at [neurarium.olicorne.org](https://neurarium.olicorne.org/?lang=en), [source code](https://github.com/thiswillbeyourgithub/neurarium)).
 
     <a href="https://neurarium.olicorne.org/?lang=en"><img alt="neurarium" src="{{ base_path }}/images/neurarium.webp" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/thiswillbeyourgithub/neurarium/refs/heads/main/docs/images/preview.webp';"></a>
 

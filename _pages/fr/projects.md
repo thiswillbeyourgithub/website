@@ -71,7 +71,7 @@ Mes dépôts de code sont actuellement hébergés sur [github](https://github.co
 ## Médecine / Science Informatique / Gros projets
 {: #larger-projects}
 *25 projets jusqu'à présent*
-- [neurarium](https://neurarium.olicorne.org/?lang=fr) : Un atlas 3D à sources notées qui relie l'anatomie cérébrale, les voies, les récepteurs et les médicaments psychiatriques dans un même modèle interrogeable (instance publique gratuite sur [neurarium.olicorne.org](https://neurarium.olicorne.org/?lang=fr), [code source](https://github.com/thiswillbeyourgithub/neurarium)).
+- [neurarium](https://neurarium.olicorne.org/?lang=fr) : Un effort pour transformer les connaissances en neurosciences en données structurées, avec une visionneuse intuitive, où chaque entrée (région, voie, récepteur, médicament) porte sa source et son niveau de vérification (instance publique gratuite sur [neurarium.olicorne.org](https://neurarium.olicorne.org/?lang=fr), [code source](https://github.com/thiswillbeyourgithub/neurarium)).
 
     <a href="https://neurarium.olicorne.org/?lang=fr"><img alt="capture de neurarium" src="{{ base_path }}/images/neurarium.webp" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/thiswillbeyourgithub/neurarium/refs/heads/main/docs/images/preview.webp';"></a>
 
