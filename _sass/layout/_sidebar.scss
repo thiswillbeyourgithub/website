@@ -114,6 +114,8 @@
       border-bottom: 0;
 
       &:hover {
+        color: var(--global-link-color);
+        background: transparent;
         text-decoration: underline;
       }
     }
