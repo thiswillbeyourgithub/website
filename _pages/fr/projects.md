@@ -75,9 +75,9 @@ Mes dépôts de code sont actuellement hébergés sur [github](https://github.co
 
     <a href="https://psymap.olicorne.org"><img alt="capture de psymap" src="{{ base_path }}/images/psymap.webp"></a>
 
-- [BFCRS in GIFs](https://bushfrancis.olicorne.org) : Un aide-mémoire visuel non officiel de l'échelle de catatonie de Bush-Francis, pour celles et ceux qui ont déjà vu les vidéos de formation de l'Université de Rochester, avec de courtes boucles sous-titrées en anglais et en français (instance publique gratuite sur [bushfrancis.olicorne.org](https://bushfrancis.olicorne.org), [code source](https://github.com/thiswillbeyourgithub/catatogif)).
+- [CatatoGIF](https://catatogif.olicorne.org) : Un aide-mémoire visuel non officiel de l'échelle de catatonie de Bush-Francis, pour celles et ceux qui ont déjà vu les vidéos de formation de l'Université de Rochester, avec de courtes boucles sous-titrées en anglais et en français (instance publique gratuite sur [catatogif.olicorne.org](https://catatogif.olicorne.org), [code source](https://github.com/thiswillbeyourgithub/catatogif)).
 
-    <a href="https://bushfrancis.olicorne.org"><img alt="capture de BFCRS in GIFs" src="{{ base_path }}/images/bushfrancis.fr.webp"></a>
+    <a href="https://catatogif.olicorne.org"><img alt="capture de CatatoGIF" src="{{ base_path }}/images/catatogif.fr.webp"></a>
 
 - [neurarium](https://neurarium.olicorne.org/?lang=fr) : Un effort pour transformer les connaissances en neurosciences en données structurées, avec une visionneuse intuitive, où chaque entrée (région, voie, récepteur, médicament) porte sa source et son niveau de vérification (instance publique gratuite sur [neurarium.olicorne.org](https://neurarium.olicorne.org/?lang=fr), [code source](https://github.com/thiswillbeyourgithub/neurarium)).
 
