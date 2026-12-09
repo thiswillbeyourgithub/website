@@ -74,11 +74,11 @@ My code repositories are currently hosted on [github](https://github.com/thiswil
 *27 projects so far*
 - [psymap](https://psymap.olicorne.org): Find the adult and child psychiatric sector of an address in Île-de-France, with the contact details of the CMP, from the Psycom mental health guides, and print a sheet for the patient (free public instance at [psymap.olicorne.org](https://psymap.olicorne.org), [source code](https://github.com/thiswillbeyourgithub/psymap)).
 
-    <a href="https://psymap.olicorne.org"><img alt="psymap" src="{{ base_path }}/images/psymap.webp"></a>
+    <a href="https://psymap.olicorne.org"><img alt="psymap" src="{{ base_path }}/images/psymap.webp" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/thiswillbeyourgithub/psymap/refs/heads/main/docs/screenshot.webp';"></a>
 
 - [CatatoGIF](https://catatogif.olicorne.org): An unofficial visual reminder of the Bush-Francis Catatonia Rating Scale for those who have already watched the University of Rochester training videos, with short subtitled loops in English and French (free public instance at [catatogif.olicorne.org](https://catatogif.olicorne.org), [source code](https://github.com/thiswillbeyourgithub/catatogif)).
 
-    <a href="https://catatogif.olicorne.org"><img alt="CatatoGIF" src="{{ base_path }}/images/catatogif.en.webp"></a>
+    <a href="https://catatogif.olicorne.org"><img alt="CatatoGIF" src="{{ base_path }}/images/catatogif.en.webp" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/thiswillbeyourgithub/catatogif/refs/heads/main/docs/screenshot.en.webp';"></a>
 
 - [neurarium](https://neurarium.olicorne.org/?lang=en): An effort to turn neuroscience knowledge into structured data with an intuitive viewer, where every entry (region, pathway, receptor, drug) carries its source and how well it was checked (free public instance at [neurarium.olicorne.org](https://neurarium.olicorne.org/?lang=en), [source code](https://github.com/thiswillbeyourgithub/neurarium)).
 

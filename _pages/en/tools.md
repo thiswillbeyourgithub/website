@@ -40,11 +40,11 @@ On this page, I try to keep track of resources I think can be useful to psychiat
 
 - I made [psymap](https://psymap.olicorne.org) to find the adult and child psychiatric sector of an address in Île-de-France, with the contact details of the CMP, from the [Psycom mental health guides](https://www.psycom.org/sorienter/les-guides-sante-mentale/), and print a sheet for the patient (always check the guide). [Public instance](https://psymap.olicorne.org), [source code](https://github.com/thiswillbeyourgithub/psymap).
 
-  <a href="https://psymap.olicorne.org"><img alt="psymap" src="{{ base_path }}/images/psymap.webp"></a>
+  <a href="https://psymap.olicorne.org"><img alt="psymap" src="{{ base_path }}/images/psymap.webp" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/thiswillbeyourgithub/psymap/refs/heads/main/docs/screenshot.webp';"></a>
 
 - I made [CatatoGIF](https://catatogif.olicorne.org){: #catatogif} from the [University of Rochester BFCRS videos](https://www.urmc.rochester.edu/psychiatry/divisions/collaborative-care-and-wellness/bush-francis-catatonia-rating-scale/bfcrs): short loops of each item of the Bush-Francis Catatonia Rating Scale with the dialogue as subtitles, to check a sign at a glance. [Public instance](https://catatogif.olicorne.org), [source code](https://github.com/thiswillbeyourgithub/catatogif).
 
-  <a href="https://catatogif.olicorne.org"><img alt="CatatoGIF" src="{{ base_path }}/images/catatogif.en.webp"></a>
+  <a href="https://catatogif.olicorne.org"><img alt="CatatoGIF" src="{{ base_path }}/images/catatogif.en.webp" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/thiswillbeyourgithub/catatogif/refs/heads/main/docs/screenshot.en.webp';"></a>
 
 - I made [WebSend](https://websend.olicorne.org) to scan documents without a flatbed scanner: open the page on your phone and on the computer, and the photo transfers directly between the two, end-to-end encrypted. [Public instance](https://websend.olicorne.org), [source code](https://github.com/thiswillbeyourgithub/WebSend).
 

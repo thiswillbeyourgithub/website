@@ -43,11 +43,11 @@ Sur cette page, j'essaie de garder une trace des ressources qui peuvent être ut
 
 - J'ai fait [psymap](https://psymap.olicorne.org) pour retrouver le secteur de psychiatrie adulte et infanto-juvénile d'une adresse d'Île-de-France, avec les coordonnées du CMP, d'après les [guides santé mentale du Psycom](https://www.psycom.org/sorienter/les-guides-sante-mentale/), et imprimer une fiche pour le patient (à toujours vérifier dans le guide). [Instance publique](https://psymap.olicorne.org), [code source](https://github.com/thiswillbeyourgithub/psymap).
 
-  <a href="https://psymap.olicorne.org"><img alt="capture de psymap" src="{{ base_path }}/images/psymap.webp"></a>
+  <a href="https://psymap.olicorne.org"><img alt="capture de psymap" src="{{ base_path }}/images/psymap.webp" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/thiswillbeyourgithub/psymap/refs/heads/main/docs/screenshot.webp';"></a>
 
 - J'ai fait [CatatoGIF](https://catatogif.olicorne.org){: #catatogif} à partir des [vidéos de la BFCRS de l'Université de Rochester](https://www.urmc.rochester.edu/psychiatry/divisions/collaborative-care-and-wellness/bush-francis-catatonia-rating-scale/bfcrs) : de courtes boucles de chaque item de l'échelle de catatonie de Bush-Francis avec les dialogues en sous-titres, pour vérifier un signe en un coup d'oeil. [Instance publique](https://catatogif.olicorne.org), [code source](https://github.com/thiswillbeyourgithub/catatogif).
 
-  <a href="https://catatogif.olicorne.org"><img alt="capture de CatatoGIF" src="{{ base_path }}/images/catatogif.fr.webp"></a>
+  <a href="https://catatogif.olicorne.org"><img alt="capture de CatatoGIF" src="{{ base_path }}/images/catatogif.fr.webp" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/thiswillbeyourgithub/catatogif/refs/heads/main/docs/screenshot.fr.webp';"></a>
 
 - J'ai fait [WebSend](https://websend.olicorne.org) pour numériser des documents sans scanner à plat : ouvrez la page sur votre téléphone et sur l'ordinateur, et la photo passe directement de l'un à l'autre, chiffrée de bout en bout. [Instance publique](https://websend.olicorne.org), [code source](https://github.com/thiswillbeyourgithub/WebSend).
 

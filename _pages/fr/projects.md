@@ -73,11 +73,11 @@ Mes dépôts de code sont actuellement hébergés sur [github](https://github.co
 *27 projets jusqu'à présent*
 - [psymap](https://psymap.olicorne.org) : Retrouver le secteur de psychiatrie adulte et infanto-juvénile d'une adresse d'Île-de-France, avec les coordonnées du CMP, d'après les guides santé mentale du Psycom, et imprimer une fiche pour le patient (instance publique gratuite sur [psymap.olicorne.org](https://psymap.olicorne.org), [code source](https://github.com/thiswillbeyourgithub/psymap)).
 
-    <a href="https://psymap.olicorne.org"><img alt="capture de psymap" src="{{ base_path }}/images/psymap.webp"></a>
+    <a href="https://psymap.olicorne.org"><img alt="capture de psymap" src="{{ base_path }}/images/psymap.webp" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/thiswillbeyourgithub/psymap/refs/heads/main/docs/screenshot.webp';"></a>
 
 - [CatatoGIF](https://catatogif.olicorne.org) : Un aide-mémoire visuel non officiel de l'échelle de catatonie de Bush-Francis, pour celles et ceux qui ont déjà vu les vidéos de formation de l'Université de Rochester, avec de courtes boucles sous-titrées en anglais et en français (instance publique gratuite sur [catatogif.olicorne.org](https://catatogif.olicorne.org), [code source](https://github.com/thiswillbeyourgithub/catatogif)).
 
-    <a href="https://catatogif.olicorne.org"><img alt="capture de CatatoGIF" src="{{ base_path }}/images/catatogif.fr.webp"></a>
+    <a href="https://catatogif.olicorne.org"><img alt="capture de CatatoGIF" src="{{ base_path }}/images/catatogif.fr.webp" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/thiswillbeyourgithub/catatogif/refs/heads/main/docs/screenshot.fr.webp';"></a>
 
 - [neurarium](https://neurarium.olicorne.org/?lang=fr) : Un effort pour transformer les connaissances en neurosciences en données structurées, avec une visionneuse intuitive, où chaque entrée (région, voie, récepteur, médicament) porte sa source et son niveau de vérification (instance publique gratuite sur [neurarium.olicorne.org](https://neurarium.olicorne.org/?lang=fr), [code source](https://github.com/thiswillbeyourgithub/neurarium)).
 
