@@ -42,6 +42,10 @@ On this page, I try to keep track of resources I think can be useful to psychiat
 
   <a href="https://psymap.olicorne.org"><img alt="psymap" src="{{ base_path }}/images/psymap.webp"></a>
 
+- I made [BFCRS in GIFs](https://bushfrancis.olicorne.org){: #bfcrs-in-gifs} from the [University of Rochester BFCRS videos](https://www.urmc.rochester.edu/psychiatry/divisions/collaborative-care-and-wellness/bush-francis-catatonia-rating-scale/bfcrs): short loops of each item of the Bush-Francis Catatonia Rating Scale with the dialogue as subtitles, to check a sign at a glance. [Public instance](https://bushfrancis.olicorne.org), [source code](https://github.com/thiswillbeyourgithub/catatogif).
+
+  <a href="https://bushfrancis.olicorne.org"><img alt="BFCRS in GIFs" src="{{ base_path }}/images/bushfrancis.en.webp"></a>
+
 - I made [WebSend](https://websend.olicorne.org) to scan documents without a flatbed scanner: open the page on your phone and on the computer, and the photo transfers directly between the two, end-to-end encrypted. [Public instance](https://websend.olicorne.org), [source code](https://github.com/thiswillbeyourgithub/WebSend).
 
 - At [pdf.olicorne.org](https://pdf.olicorne.org) I host PDF tools (rotate, remove pages, split, merge, text recognition, etc.) that run entirely in your browser: your PDF never reaches a server. It is a [BentoPDF](https://github.com/alam00000/bentopdf) instance.
@@ -89,9 +93,7 @@ On this page, I try to keep track of resources I think can be useful to psychiat
 - [QTc calculation](https://www.psychopharma.fr/qtc) by [PsychoPharma.fr](https://www.psychopharma.fr).
 - [Anticholinergic burden calculation (ACBcalc)](https://www.acbcalc.com/).
 - For catatonia, I found the [videos of the BFCRS (Bush-Francis Catatonia Rating Scale)](https://www.urmc.rochester.edu/psychiatry/divisions/collaborative-care-and-wellness/bush-francis-catatonia-rating-scale/bfcrs) by the University of Rochester very helpful: each item of the scale is illustrated by a video, which makes the signs much easier to recognize.
-  - I made [BFCRS in GIFs](https://bushfrancis.olicorne.org) from these videos: short loops of each item with the dialogue as subtitles, to check a sign at a glance. [Public instance](https://bushfrancis.olicorne.org), [source code](https://github.com/thiswillbeyourgithub/catatogif).
-
-    <a href="https://bushfrancis.olicorne.org"><img alt="BFCRS in GIFs" src="{{ base_path }}/images/bushfrancis.en.webp"></a>
+  - See [BFCRS in GIFs](#bfcrs-in-gifs), which I made from these videos.
 
 # Clinical
 - Refresher sheets by [Tutorat TECT](https://tutorat-tect.org/fiches-de-stage/), handy to brush up on the basics: [ECG](https://tutorat-tect.org/wp-content/uploads/fiches-stage/Fiche%20ECG.pdf) ([mirror]({{ base_path }}/tutorat_TECT/Fiche%20ECG.pdf)), [chest X-ray](https://tutorat-tect.org/wp-content/uploads/fiches-stage/Fiche%20Radiologie%20Thoracique.pdf) ([mirror]({{ base_path }}/tutorat_TECT/Fiche%20Radiologie%20Thoracique.pdf)), [lab tests](https://tutorat-tect.org/wp-content/uploads/fiches-stage/Fiche%20Biologie.pdf) ([mirror]({{ base_path }}/tutorat_TECT/Fiche%20Biologie.pdf)).
