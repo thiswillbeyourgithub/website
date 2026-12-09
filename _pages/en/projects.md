@@ -104,7 +104,7 @@ Common transcription software makes too many mistakes on medical text. UltiMed i
 
 - [Plumed](https://plumed.fr/): Voice dictation for French healthcare workers, typed into any application on Windows, macOS and Linux, with recognition running on the computer itself. It is a fork of [Murmure](https://github.com/Kieirra/murmure) that gathers the [UltiMed](https://github.com/UltiMed-Org) model, the correction rules from Parakeet Web's medical mode and my earlier contributions to Murmure.
 
-    <a href="https://plumed.fr/"><img alt="Plumed" src="{{ base_path }}/images/plumed.webp" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/plumedorg/plumed/main/docs/screenshots/accueil.png';"></a>
+    <a href="https://plumed.fr/"><img alt="Plumed" src="{{ base_path }}/images/plumed.png" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/plumedorg/plumed/main/docs/screenshots/accueil.png';"></a>
 
 - [UltiMed](https://github.com/UltiMed-Org): An open French medical speech dataset (no patient data), a [Parakeet](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3) finetune optimized for CPU and the browser, the scripts behind them, and rules that fix the remaining errors (used in [Plumed](https://plumed.fr/), testable in [Parakeet Web](https://parakeetweb.olicorne.org)).
 - [parakeet-tdt-0.6b-v3-optimized-onnx](https://huggingface.co/Olicorne/parakeet-tdt-0.6b-v3-optimized-onnx): A version of NVIDIA's [Parakeet](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3) speech recognition model heavily optimized to run on low-end machines and in the browser.

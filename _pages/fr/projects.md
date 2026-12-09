@@ -103,7 +103,7 @@ Les logiciels de transcription courants font trop d'erreurs sur les textes médi
 
 - [Plumed](https://plumed.fr/) : Une dictée vocale pour les soignants francophones, qui écrit dans n'importe quelle application sous Windows, macOS et Linux, avec une reconnaissance qui tourne sur l'ordinateur lui-même. C'est un fork de [Murmure](https://github.com/Kieirra/murmure) qui réunit le modèle [UltiMed](https://github.com/UltiMed-Org), les règles de correction du mode médical de Parakeet Web et mes contributions passées à Murmure.
 
-    <a href="https://plumed.fr/"><img alt="capture de Plumed" src="{{ base_path }}/images/plumed.webp" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/plumedorg/plumed/main/docs/screenshots/accueil.png';"></a>
+    <a href="https://plumed.fr/"><img alt="capture de Plumed" src="{{ base_path }}/images/plumed.png" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/plumedorg/plumed/main/docs/screenshots/accueil.png';"></a>
 
 - [UltiMed](https://github.com/UltiMed-Org) : Un jeu de données ouvert de parole médicale française (sans aucune donnée patient), un affinage de [Parakeet](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3) optimisé pour le CPU et le navigateur, les scripts qui les ont produits, et des règles qui corrigent les erreurs restantes (utilisé dans [Plumed](https://plumed.fr/), testable dans [Parakeet Web](https://parakeetweb.olicorne.org)).
 - [parakeet-tdt-0.6b-v3-optimized-onnx](https://huggingface.co/Olicorne/parakeet-tdt-0.6b-v3-optimized-onnx) : Une version du modèle de reconnaissance vocale [Parakeet](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3) de NVIDIA, fortement optimisée pour tourner sur des machines modestes et dans le navigateur.
