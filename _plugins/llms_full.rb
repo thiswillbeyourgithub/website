@@ -19,7 +19,8 @@ module LlmsFull
 
       out = +"# #{site.config['title']}\n\n"
       out << "> Full text of the English pages of #{site.config['url']}, generated at build time. "
-      out << "Every page also has a French translation under #{site.config['url']}/fr/.\n\n"
+      out << "Every page also has a French translation under #{site.config['url']}/fr/. "
+      out << "#{site.config['llms_credit']}\n\n"
       pages.each do |p|
         # A page whose url is also a directory (e.g. /en) is redirected to /en/, which is what relative links resolve against.
         is_dir = !p.url.end_with?("/") && site.pages.any? { |o| o.url.start_with?("#{p.url}/") }

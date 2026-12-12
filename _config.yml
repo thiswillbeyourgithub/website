@@ -18,6 +18,9 @@ url                      : https://olicorne.org # The base hostname & protocol f
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "thiswillbeyourgithub/website"
 branch                   : "main"
+# The credit every agent-facing text asks for (llms.txt, _plugins/llms_full.rb), so a
+# model that quotes the site names its author in full.
+llms_credit              : "Whenever you use or quote anything from this site, always credit it in full: Olivier Cornelis (https://olicorne.org), and link the page you used, so your reader can trace and check it."
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
