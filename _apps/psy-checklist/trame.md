@@ -18,6 +18,7 @@
 ## Informations administratives <!-- entete urgence suivi -->
 - (Nom et prénom)
 - Date de naissance
+- Lecture et écriture du français : sait lire / sait écrire
 - Nom de l'intervenant
 - Médecin traitant : nom / coordonnées / date de la dernière consultation
 - Personne de confiance : nom / lien / coordonnées / désignée par écrit ?
