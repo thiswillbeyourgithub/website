@@ -297,6 +297,11 @@ defaults:
   #     layout: talk
   #     author_profile: true
   #     share: true
+  # static html under images/ (iframe embeds like plotly charts) are not standalone pages
+  - scope:
+      path: "images"
+    values:
+      sitemap: false
 
 
 # Sass/SCSS
