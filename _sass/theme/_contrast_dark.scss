@@ -109,9 +109,9 @@ html[data-theme="dark"] {
     }
 
     .notice--purple {
-      background-color: mix($background, #4b0082, 80%);
+      background-color: mix($background, #8a5cf0, 80%);
       color: #{$text};
-      border-left: 4px solid #b39ddb;
+      border-left: 4px solid #8a5cf0;
     }
   }
 

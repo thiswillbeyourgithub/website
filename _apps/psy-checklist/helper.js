@@ -2071,14 +2071,14 @@
    * theme: the site marks night mode with data-theme="dark" on <html> (set
    * before first paint from the theme toggle or the system setting), and
    * leaves it out in day mode. The local dev page has no toggle: day colors.
-   * The accent is the site's purple (indigo #4b0082 by day, lavender #b39ddb
-   * by night, as in its blockquotes); the other tints are derived from it. */
+   * The accent is the site's violet (#8a5cf0, the same value by day and by
+   * night, as in its purple notices); the other tints are derived from it. */
   const CSS = `
   .trh{--bg:#fafafa;--panel:#fff;--fg:#222;--muted:#666;--faint:#888;--border:#ccc;--btn-border:#bbb;--hover:#f1ebf8;
-    --accent:#4b0082;--cur:#f3ecfb;--on:#e6d9f5;--sec1:#e4dcef;--sec2:#f0ebf6;--head:#f5f0fa;--check:#fbf7e6;--check-border:#d9cf9f;
+    --accent:#8a5cf0;--cur:#f3ecfb;--on:#e6d9f5;--sec1:#e4dcef;--sec2:#f0ebf6;--head:#f5f0fa;--check:#fbf7e6;--check-border:#d9cf9f;
     --ok:#080;--ok-bg:#dfd;--ok-fg:#050;--neg:#c60;--neg-bg:#fed;--neg-fg:#840;--hl:#ffe680;--hl-border:#c90}
   html[data-theme="dark"] .trh{--bg:#1b1d22;--panel:#23262d;--fg:#e2e2e2;--muted:#a3a3a3;--faint:#8c8c8c;--border:#3a3e47;
-    --btn-border:#4b505b;--hover:#2f2a3a;--accent:#b39ddb;--cur:#2e2640;--on:#3d3058;--sec1:#363042;--sec2:#2c2836;--head:#28252f;
+    --btn-border:#4b505b;--hover:#2f2a3a;--accent:#8a5cf0;--cur:#2e2640;--on:#3d3058;--sec1:#363042;--sec2:#2c2836;--head:#28252f;
     --check:#2c2a1e;--check-border:#5e5634;--ok:#5c5;--ok-bg:#1e3a23;--ok-fg:#9e9;--neg:#e93;--neg-bg:#3d2b17;--neg-fg:#fc8;
     --hl:#5a4a10;--hl-border:#c90}
   .trh{position:fixed;top:0;left:0;width:100%;height:100vh;height:100dvh;z-index:99999;display:none;flex-direction:column;
@@ -2453,10 +2453,10 @@
   const PAGE_CSS = `
   .trame-open-wrap{text-align:center;margin:2em 0}
   .trame-open-btn{font:inherit;font-size:1.2em;font-weight:600;padding:.8em 1.8em;border:none;border-radius:999px;cursor:pointer;
-    color:#fff;background:linear-gradient(135deg,#4b0082,#7b4bd1);box-shadow:0 4px 14px rgba(75,0,130,.35);
+    color:#fff;background:linear-gradient(135deg,#8a5cf0,#7b4bd1);box-shadow:0 4px 14px rgba(138,92,240,.35);
     transition:transform .15s,box-shadow .15s}
-  .trame-open-btn:hover,.trame-open-btn:focus-visible{transform:translateY(-2px);box-shadow:0 6px 20px rgba(75,0,130,.5)}
-  .trp-toc{border-left:3px solid #7b4bd1;padding:.3em 1em;margin:1.5em 0 1em}
+  .trame-open-btn:hover,.trame-open-btn:focus-visible{transform:translateY(-2px);box-shadow:0 6px 20px rgba(138,92,240,.5)}
+  .trp-toc{border-left:3px solid #8a5cf0;padding:.3em 1em;margin:1.5em 0 1em}
   .trp-toc>ol{margin:.3em 0 0;columns:2 16em}
   .trp-toc>ol>li{break-inside:avoid}
   .trp-toc ol ol{margin:0;font-size:.9em}
