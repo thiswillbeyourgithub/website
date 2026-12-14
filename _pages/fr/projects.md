@@ -25,7 +25,7 @@ Mes dépôts de code sont actuellement hébergés sur [github](https://github.co
 
 [![(Cliquez ici si ca ne charge pas)](https://gstats.olicorne.org)](https://uncached.gstats.olicorne.org)
 
-*Nombre de projets individuels sur cette page : 138*
+*Nombre de projets individuels sur cette page : 139*
 
 *Certains de mes projets sont également publiés sur [PyPI](https://pypi.org/user/thiswillbeyourgithub/), totalisant plus de 7k téléchargements par mois (en mars 2026).*
 
@@ -70,7 +70,9 @@ Mes dépôts de code sont actuellement hébergés sur [github](https://github.co
 
 ## Médecine / Science Informatique / Gros projets
 {: #larger-projects}
-*27 projets jusqu'à présent*
+*28 projets jusqu'à présent*
+- [justelaCIM](https://cim.olicorne.org) : Recherche sémantique dans la CIM-10 et la CIM-11, en français et en anglais : on décrit une pathologie avec ses propres mots et on obtient les codes les plus proches, regroupés sous leur catégorie (instance publique gratuite sur [cim.olicorne.org](https://cim.olicorne.org), [code source](https://github.com/thiswillbeyourgithub/justelaCIM)).
+
 - [psymap](https://psymap.olicorne.org) : Retrouver le secteur de psychiatrie adulte et infanto-juvénile d'une adresse d'Île-de-France, avec les coordonnées du CMP, d'après les guides santé mentale du Psycom, et imprimer une fiche pour le patient (instance publique gratuite sur [psymap.olicorne.org](https://psymap.olicorne.org), [code source](https://github.com/thiswillbeyourgithub/psymap)).
 
     <a href="https://psymap.olicorne.org"><img alt="capture de psymap" src="{{ base_path }}/images/psymap.webp" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/thiswillbeyourgithub/psymap/refs/heads/main/docs/screenshot.webp';"></a>

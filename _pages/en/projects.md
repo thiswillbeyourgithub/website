@@ -26,7 +26,7 @@ My code repositories are currently hosted on [github](https://github.com/thiswil
 
 [![(click if this doesn't load)](https://gstats.olicorne.org)](https://uncached.gstats.olicorne.org)
 
-*Individual project count on this page: 138*
+*Individual project count on this page: 139*
 
 *Some of my projects are also published on [PyPI](https://pypi.org/user/thiswillbeyourgithub/), totaling more than 7k downloads per month (as of March 2026).*
 
@@ -71,7 +71,9 @@ My code repositories are currently hosted on [github](https://github.com/thiswil
 
 ## Medicine / Computer Science / Larger projects
 {: #larger-projects}
-*27 projects so far*
+*28 projects so far*
+- [justelaCIM](https://cim.olicorne.org): Semantic search over ICD-10 and ICD-11, in French and English: you describe a condition in your own words and get the closest codes, grouped under their category (free public instance at [cim.olicorne.org](https://cim.olicorne.org), [source code](https://github.com/thiswillbeyourgithub/justelaCIM)).
+
 - [psymap](https://psymap.olicorne.org): Find the adult and child psychiatric sector of an address in Île-de-France, with the contact details of the CMP, from the Psycom mental health guides, and print a sheet for the patient (free public instance at [psymap.olicorne.org](https://psymap.olicorne.org), [source code](https://github.com/thiswillbeyourgithub/psymap)).
 
     <a href="https://psymap.olicorne.org"><img alt="psymap" src="{{ base_path }}/images/psymap.webp" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/thiswillbeyourgithub/psymap/refs/heads/main/docs/screenshot.webp';"></a>
