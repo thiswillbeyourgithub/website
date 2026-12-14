@@ -25,6 +25,8 @@ Pour ceux qui, comme moi, sont soucieux de leur vie privée : mon adresse est ac
 
 Vous pouvez télécharger ma clé publique [PGP](https://en.wikipedia.org/wiki/Pretty_Good_Privacy) ici : [Clé publique PGP](../files/PGP_public_key)  (empreinte : `2d865b11d32836fdf346cb4cdd066352a75a462b`).
 
+Je signe certains PDF électroniquement ; les clés pour vérifier ces signatures sont [ici](../files/pdf-signing/README.txt).
+
 
 ## Autres moyens
 

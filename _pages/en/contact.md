@@ -27,6 +27,8 @@ For the privacy-minded like me: my address is currently hosted at [Proton Mail](
 
 You can download my [PGP](https://en.wikipedia.org/wiki/Pretty_Good_Privacy) public key here: [PGP Public Key](../files/PGP_public_key) (fingerprint: `2d865b11d32836fdf346cb4cdd066352a75a462b`).
 
+I sign some PDFs electronically; the keys to verify these signatures are [here](../files/pdf-signing/README.txt).
+
 
 ## Other means
 
