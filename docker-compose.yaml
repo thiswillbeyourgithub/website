@@ -18,6 +18,16 @@ services:
     labels: ["com.centurylinklabs.watchtower.scope=autoupdate"]
     security_opt:
     - no-new-privileges:true
+    # jekyll runs as uid 1000 on port 4000: it needs no Linux capability
+    cap_drop:
+    - ALL
+    # the first build of the site takes a while, hence the long start period
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "-o", "/dev/null", "http://127.0.0.1:4000/"]
+      interval: 60s
+      timeout: 10s
+      retries: 3
+      start_period: 300s
     pull_policy: always
     restart: unless-stopped
     oom_score_adj: -850   # almost never chosen (-1000 = never, caddy=900)
