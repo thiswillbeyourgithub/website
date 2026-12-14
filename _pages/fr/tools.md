@@ -29,6 +29,8 @@ Sur cette page, j'essaie de garder une trace des ressources qui peuvent être ut
 
 - J'ai fait [justelesRCP](https://justelesrcp.olicorne.org) pour consulter plus vite les données des médicaments : les RCP officiels (données ouvertes ANSM/BDPM/EMA, environ 15 600 médicaments) sur un site rapide et sans publicité, avec une recherche en langage naturel basée sur l'IA. [Instance publique](https://justelesrcp.olicorne.org), [code source](https://github.com/thiswillbeyourgithub/justelesRCP).
 
+- J'ai fait [justelaCIM](https://cim.olicorne.org) pour trouver plus vite un code diagnostique : la CIM-10 (version française à usage PMSI) et la CIM-11, interrogeables en décrivant la pathologie avec ses propres mots. [Instance publique](https://cim.olicorne.org), [code source](https://github.com/thiswillbeyourgithub/justelaCIM).
+
 - J'ai fait [neurarium](https://neurarium.olicorne.org/?lang=fr), un effort pour transformer les connaissances en neurosciences en données structurées, avec une visionneuse intuitive : régions, projections, récepteurs, psychotropes et leur métabolisme, chaque entrée portant sa source et son niveau de vérification. [Instance publique](https://neurarium.olicorne.org/?lang=fr), [code source](https://github.com/thiswillbeyourgithub/neurarium).
 
   <a href="https://neurarium.olicorne.org/?lang=fr"><img alt="capture de neurarium" src="{{ base_path }}/images/neurarium.webp" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/thiswillbeyourgithub/neurarium/refs/heads/main/docs/images/preview.webp';"></a>
