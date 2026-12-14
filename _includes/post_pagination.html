@@ -2,7 +2,9 @@
 
 {% comment %}Filter posts by current page language to ensure navigation stays within the same language{% endcomment %}
 {% assign page_lang = page.lang | default: 'en' %}
-{% assign lang_posts = site.posts | where: "lang", page_lang %}
+{% comment %}Drafts are left out so a public post never links to (and leaks the title of) a draft. The current page is
+kept even when it is a draft, so the position lookup below still finds it when previewing a draft.{% endcomment %}
+{% assign lang_posts = site.posts | where: "lang", page_lang | where_exp: "post", "post.draft != true or post.url == page.url" %}
 
 {% comment %}Find current post's position in language-filtered posts (site.posts is ordered newest to oldest){% endcomment %}
 {% assign prev_post = nil %}

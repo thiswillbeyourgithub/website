@@ -35,7 +35,8 @@
             {% endif %}
           {% endfor %}
           {% comment %}Build language selector by deduplicating translations{% endcomment %}
-          {% assign posts=site.posts | where:"ref", page.ref %}
+          {% comment %}A draft translation of a public post is not offered in the language selector of the public page.{% endcomment %}
+          {% assign posts=site.posts | where:"ref", page.ref | where_exp: "post", "post.draft != true or page.draft == true" %}
           {% assign pages=site.pages | where:"ref", page.ref %}
           {% assign publications=site.publications | where:"ref", page.ref %}
           {% assign all_translations = posts | concat: pages | concat: publications %}

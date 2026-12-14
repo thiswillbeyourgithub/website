@@ -113,7 +113,8 @@
 {% endif %}
 
 <!-- Language alternatives for multilingual SEO -->
-{% assign posts=site.posts | where:"ref", page.ref | sort: 'lang' %}
+{% comment %}A draft translation of a public post is not advertised as an hreflang alternative.{% endcomment %}
+{% assign posts=site.posts | where:"ref", page.ref | where_exp: "post", "post.draft != true or page.draft == true" | sort: 'lang' %}
 {% for post in posts %}
   <link rel="alternate" hreflang="{{ post.lang }}" href="{{ post.url | prepend: seo_url }}" />
 {% endfor %}
