@@ -22,6 +22,8 @@ Comme afficher cette adresse sur cette page web invite beaucoup de spam, envisag
 
 Pour ceux qui, comme moi, sont soucieux de leur vie privée : mon adresse est actuellement hébergée chez [Proton Mail](https://proton.me/mail), donc si vous m'écrivez depuis un compte Proton (un compte gratuit suffit), toute la conversation est automatiquement chiffrée de bout en bout, sans acrobaties PGP.
 
+Pour les professionnels de santé, mon adresse [MSSanté](https://esante.gouv.fr/produits-services/mssante) est `olivier.cornelis@medecin.mssante.fr`. Elle n'est joignable que depuis une autre adresse MSSanté, ou si je vous ai déjà écrit depuis celle-ci.
+
 
 Vous pouvez télécharger ma clé publique [PGP](https://en.wikipedia.org/wiki/Pretty_Good_Privacy) ici : [Clé publique PGP](../files/PGP_public_key)  (empreinte : `2d865b11d32836fdf346cb4cdd066352a75a462b`).
 
