@@ -203,13 +203,19 @@ ARFID | trouble de l'alimentation restrictive ou évitante : restriction aliment
 -->
 
 ## Sommeil <!-- urgence suivi -->
-- Rythme de sommeil : heure du coucher / endormissement / réveil / lever / réveils nocturnes / cauchemars / qualité / durée totale
+- Rythme de sommeil : heure du coucher / endormissement / réveil / lever / réveils nocturnes / qualité / durée totale
 - Plaintes : insomnie d'endormissement / réveils nocturnes / réveil précoce / sommeil non récupérateur / hypersomnie / somnolence diurne / siestes
     - retentissement diurne : fatigue / concentration / irritabilité / somnolence au volant
-- Ronflements
+- Ronflements (dépistage SAOS)
     - (intensité) : ronfle beaucoup / ronfle un peu / ne ronfle pas
-    - remarques du ou de la partenaire ou de l'entourage : pauses respiratoires / chambre à part / réveils en suffoquant
+    - dort seul(e) car fait trop de bruit la nuit
+    - réveils en apnée ou en suffoquant
+    - remarques du ou de la partenaire ou de l'entourage : pauses respiratoires
     - gêne ou problèmes déjà rencontrés à cause des ronflements
+- Cauchemars
+    - fréquence
+    - (récurrence) : toujours le même cauchemar / cauchemars variés
+    - (après le cauchemar) : se rendort / ne se rendort pas
 - Autres troubles du sommeil : jambes sans repos / somnambulisme / terreurs nocturnes / paralysie du sommeil / bruxisme / parle en dormant
 - Aides au sommeil : hypnotiques / mélatonine / plantes / alcool / cannabis / écrans / rituels
 <!-- glossaire
@@ -222,6 +228,7 @@ somnambulisme : déambulation pendant le sommeil profond, sans souvenir au réve
 terreurs nocturnes : réveils brutaux en cris et en panique pendant le sommeil profond, sans souvenir
 paralysie du sommeil : incapacité transitoire de bouger à l'endormissement ou au réveil, parfois avec hallucinations
 bruxisme : grincement ou serrage des dents pendant le sommeil
+cauchemars récurrents : même rêve angoissant qui revient, évocateur d'un TSPT
 -->
 
 ## Transit
