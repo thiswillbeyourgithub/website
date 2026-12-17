@@ -573,6 +573,7 @@ alliance thérapeutique : qualité du lien de confiance et de collaboration entr
 
 ## Évaluation clinique <!-- urgence suivi phrase -->
 - Systématiquement pour chaque symptôme : date de début / récurrence / intensité / facteurs déclenchants / retentissement
+- Comportement : calme / agité(e) / coopérant(e) / non coopérant(e)
 - Présentation
     - âge apparent
     - corpulence
