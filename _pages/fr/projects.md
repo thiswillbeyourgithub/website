@@ -25,7 +25,7 @@ Mes dépôts de code sont actuellement hébergés sur [github](https://github.co
 
 [![(Cliquez ici si ca ne charge pas)](https://gstats.olicorne.org)](https://uncached.gstats.olicorne.org)
 
-*Nombre de projets individuels sur cette page : 139*
+*Nombre de projets individuels sur cette page : 140*
 
 *Certains de mes projets sont également publiés sur [PyPI](https://pypi.org/user/thiswillbeyourgithub/), totalisant plus de 7k téléchargements par mois (en mars 2026).*
 
@@ -70,7 +70,7 @@ Mes dépôts de code sont actuellement hébergés sur [github](https://github.co
 
 ## Médecine / Science Informatique / Gros projets
 {: #larger-projects}
-*28 projets jusqu'à présent*
+*29 projets jusqu'à présent*
 - [justelaCIM](https://cim.olicorne.org) : Recherche sémantique dans la CIM-10 et la CIM-11, en français et en anglais : on décrit une pathologie avec ses propres mots et on obtient les codes les plus proches, regroupés sous leur catégorie (instance publique gratuite sur [cim.olicorne.org](https://cim.olicorne.org), [code source](https://github.com/thiswillbeyourgithub/justelaCIM)).
 
 - [psymap](https://psymap.olicorne.org) : Retrouver le secteur de psychiatrie adulte et infanto-juvénile d'une adresse d'Île-de-France, avec les coordonnées du CMP, d'après les guides santé mentale du Psycom, et imprimer une fiche pour le patient (instance publique gratuite sur [psymap.olicorne.org](https://psymap.olicorne.org), [code source](https://github.com/thiswillbeyourgithub/psymap)).
@@ -103,6 +103,7 @@ Mes dépôts de code sont actuellement hébergés sur [github](https://github.co
 
 Les logiciels de transcription courants font trop d'erreurs sur les textes médicaux. UltiMed est ma tentative d'alternative ouverte.
 
+- [Voxtral-4B-TTS-2603-extra-voices](https://huggingface.co/Olicorne/Voxtral-4B-TTS-2603-extra-voices) : Une extension de la table des voix du modèle de synthèse vocale [Voxtral](https://huggingface.co/mistralai/Voxtral-4B-TTS-2603) de Mistral, ajoutant 50 voix dans 7 langues, faite pour générer des dictées médicales synthétiques plus variées pour [UltiMed](https://github.com/UltiMed-Org).
 - [Plumed](https://plumed.fr/) : Une dictée vocale pour les soignants francophones, qui écrit dans n'importe quelle application sous Windows, macOS et Linux, avec une reconnaissance qui tourne sur l'ordinateur lui-même. C'est un fork de [Murmure](https://github.com/Kieirra/murmure) qui réunit le modèle [UltiMed](https://github.com/UltiMed-Org), les règles de correction du mode médical de Parakeet Web et mes contributions passées à Murmure.
 
     <a href="https://plumed.fr/"><img alt="capture de Plumed" src="{{ base_path }}/images/plumed.png" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/plumedorg/plumed/main/docs/screenshots/accueil.png';"></a>

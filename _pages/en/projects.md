@@ -26,7 +26,7 @@ My code repositories are currently hosted on [github](https://github.com/thiswil
 
 [![(click if this doesn't load)](https://gstats.olicorne.org)](https://uncached.gstats.olicorne.org)
 
-*Individual project count on this page: 139*
+*Individual project count on this page: 140*
 
 *Some of my projects are also published on [PyPI](https://pypi.org/user/thiswillbeyourgithub/), totaling more than 7k downloads per month (as of March 2026).*
 
@@ -71,7 +71,7 @@ My code repositories are currently hosted on [github](https://github.com/thiswil
 
 ## Medicine / Computer Science / Larger projects
 {: #larger-projects}
-*28 projects so far*
+*29 projects so far*
 - [justelaCIM](https://cim.olicorne.org): Semantic search over ICD-10 and ICD-11, in French and English: you describe a condition in your own words and get the closest codes, grouped under their category (free public instance at [cim.olicorne.org](https://cim.olicorne.org), [source code](https://github.com/thiswillbeyourgithub/justelaCIM)).
 
 - [psymap](https://psymap.olicorne.org): Find the adult and child psychiatric sector of an address in Île-de-France, with the contact details of the CMP, from the Psycom mental health guides, and print a sheet for the patient (free public instance at [psymap.olicorne.org](https://psymap.olicorne.org), [source code](https://github.com/thiswillbeyourgithub/psymap)).
@@ -104,6 +104,7 @@ My code repositories are currently hosted on [github](https://github.com/thiswil
 
 Common transcription software makes too many mistakes on medical text. UltiMed is my attempt at an open alternative.
 
+- [Voxtral-4B-TTS-2603-extra-voices](https://huggingface.co/Olicorne/Voxtral-4B-TTS-2603-extra-voices): A voice-table extension of Mistral's [Voxtral](https://huggingface.co/mistralai/Voxtral-4B-TTS-2603) TTS model adding 50 voices in 7 languages, made to generate more varied synthetic medical dictation for [UltiMed](https://github.com/UltiMed-Org).
 - [Plumed](https://plumed.fr/): Voice dictation for French healthcare workers, typed into any application on Windows, macOS and Linux, with recognition running on the computer itself. It is a fork of [Murmure](https://github.com/Kieirra/murmure) that gathers the [UltiMed](https://github.com/UltiMed-Org) model, the correction rules from Parakeet Web's medical mode and my earlier contributions to Murmure.
 
     <a href="https://plumed.fr/"><img alt="Plumed" src="{{ base_path }}/images/plumed.png" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/plumedorg/plumed/main/docs/screenshots/accueil.png';"></a>
