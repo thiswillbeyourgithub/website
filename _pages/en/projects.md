@@ -49,7 +49,7 @@ My code repositories are currently hosted on [github](https://github.com/thiswil
 <details><summary><i>A note on authorship</i></summary>
 <ul>
     <li><i>Although I've been using AI for many years, I didn't use it for coding until circa 2024. Since then, when I want AI-based assistance I almost exclusively use <a href="https://aider.chat/">aider</a> with the <b>--attribute-author</b> argument so you can see which projects and commits where done with or without it.</i></li>
-    <li><i>As of December 2025 aider seems to have been unmaintained for months. Since early 2026 I've switched to <a href="https://github.com/anthropics/claude-code">Claude Code</a> and it has (once again) revolutionized my productivity. Not only because I can now take on more ambitious projects, but more importantly because it's no longer just about coding. Managing many other things becomes automatable. The term "assistant" is now more appropriate than just "developer aid" as far as I'm concerned.</i></li>
+    <li><i>As aider has been unmaintained since late 2025, I switched to <a href="https://github.com/anthropics/claude-code">Claude Code</a> in early 2026, then to <a href="https://github.com/mistralai/mistral-vibe">Mistral Vibe</a> in December 2026. These tools save me time, including on tasks that are not about code. As with aider, the commits involved remain identifiable.</i></li>
 </ul>
 </details>
 
