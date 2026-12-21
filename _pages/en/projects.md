@@ -26,7 +26,7 @@ My code repositories are currently hosted on [github](https://github.com/thiswil
 
 [![(click if this doesn't load)](https://gstats.olicorne.org)](https://uncached.gstats.olicorne.org)
 
-*Individual project count on this page: 140*
+*Individual project count on this page: 141*
 
 *Some of my projects are also published on [PyPI](https://pypi.org/user/thiswillbeyourgithub/), totaling more than 7k downloads per month (as of March 2026).*
 
@@ -245,7 +245,8 @@ Common transcription software makes too many mistakes on medical text. UltiMed i
 - [allocine_checker](https://github.com/thiswillbeyourgithub/Allocine_Checker): A script that sends an alert when old films like *Stalker* or *Solaris* are screened in theaters nearby.
 
 ## Miscellaneous Tools
-*47 projects so far*
+*48 projects so far*
+- [Daily-Delphic-Maxims](https://github.com/thiswillbeyourgithub/Daily-Delphic-Maxims): A script that draws two [Delphic maxims](https://fr.wikipedia.org/wiki/Maximes_delphiques) each morning and adds them to a CalDAV task list (Nextcloud Tasks, synced with Tasks.org on the phone), with a balanced draw so that each maxim comes up once per cycle.
 - [endocam](https://github.com/thiswillbeyourgithub/endocam_usb_flexible_camera): A small Linux tool and Android app to preview, snap and record with an inexpensive USB endoscope camera.
 - [ICD-11_to_Langchain_Documents](https://github.com/thiswillbeyourgithub/ICD-11_to_langchain): A way to search [ICD-11](https://icd.who.int/) codes by meaning rather than by exact keywords.
 - [gpu_nvidia_vram_healthspan](https://github.com/thiswillbeyourgithub/gpu_nvidia_vram_healthspan): A way to keep the GPU's memory from overheating, since the stock fan curve only reacts to the core temperature.

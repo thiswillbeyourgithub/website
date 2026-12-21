@@ -25,7 +25,7 @@ Mes dépôts de code sont actuellement hébergés sur [github](https://github.co
 
 [![(Cliquez ici si ca ne charge pas)](https://gstats.olicorne.org)](https://uncached.gstats.olicorne.org)
 
-*Nombre de projets individuels sur cette page : 140*
+*Nombre de projets individuels sur cette page : 141*
 
 *Certains de mes projets sont également publiés sur [PyPI](https://pypi.org/user/thiswillbeyourgithub/), totalisant plus de 7k téléchargements par mois (en mars 2026).*
 
@@ -244,7 +244,8 @@ Les logiciels de transcription courants font trop d'erreurs sur les textes médi
 - [allocine_checker](https://github.com/thiswillbeyourgithub/Allocine_Checker) : Un script qui prévient quand des films anciens comme *Stalker* ou *Solaris* passent dans un cinéma proche.
 
 ## Outils Divers
-*47 projets jusqu'à présent*
+*48 projets jusqu'à présent*
+- [Daily-Delphic-Maxims](https://github.com/thiswillbeyourgithub/Daily-Delphic-Maxims) : Un script qui tire deux [maximes delphiques](https://fr.wikipedia.org/wiki/Maximes_delphiques) chaque matin et les ajoute à une liste de tâches CalDAV (Nextcloud Tasks, synchronisée avec Tasks.org sur le téléphone), avec un tirage équilibré pour que chaque maxime passe une fois par cycle.
 - [endocam](https://github.com/thiswillbeyourgithub/endocam_usb_flexible_camera) : Un petit outil Linux et une application Android pour visualiser, photographier et filmer avec une caméra endoscopique USB bon marché.
 - [ICD-11_to_Langchain_Documents](https://github.com/thiswillbeyourgithub/ICD-11_to_langchain) : Un moyen de chercher des codes [CIM-11](https://icd.who.int/) par leur sens plutôt que par mots-clés exacts.
 - [gpu_nvidia_vram_healthspan](https://github.com/thiswillbeyourgithub/gpu_nvidia_vram_healthspan) : Un moyen d'éviter la surchauffe de la mémoire du GPU, la courbe de ventilation d'origine ne réagissant qu'à la température du cœur.
