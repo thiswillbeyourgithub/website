@@ -130,8 +130,8 @@
    * "z 1", "z 2"... in this order. */
   const PRESETS = {
     exhaustif: { label: "Consultation exhaustive", short: "Ex", tip: "Déplie toutes les sections, y compris les sections rares." },
-    urgence: { label: "Consultation d'urgence", short: "Urg", tip: "Ne garde dépliées que les sections utiles en urgence (marquées « urgence » dans la trame : motif, histoire de la maladie, suicidologie, évaluation clinique, traitements actuels, conclusion...) ; les autres restent dépliables d'un clic." },
-    suivi: { label: "Consultation de suivi", short: "Suivi", tip: "Ne garde dépliées que les sections qui évoluent d'une consultation à l'autre (marquées « suivi » dans la trame : sommeil, alimentation, fonctionnement, consommations, traitements actuels, état clinique...) ; les autres restent dépliables d'un clic." },
+    urgence: { label: "Consultation d'urgence", short: "Urg", tip: "Ne garde dépliées que les sections utiles en urgence (marquées « urgence » dans la trame : motif, histoire de la maladie, cliniquement, traitements actuels, conclusion...) ; les autres restent dépliables d'un clic." },
+    suivi: { label: "Consultation de suivi", short: "Suivi", tip: "Ne garde dépliées que les sections qui évoluent d'une consultation à l'autre (marquées « suivi » dans la trame : sommeil, alimentation, fonctionnement, consommations, traitements actuels, cliniquement...) ; les autres restent dépliables d'un clic." },
   };
 
   // Placeholder for a "<!-- non -->" mark while a trame line is split, see parseTrame.

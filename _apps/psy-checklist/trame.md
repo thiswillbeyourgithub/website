@@ -538,7 +538,51 @@ mixte : épisode associant symptômes dépressifs et maniaques (agitation, tachy
 
 # Cliniquement
 
-## Suicidologie <!-- urgence suivi -->
+- Systématiquement pour chaque symptôme : date de début / récurrence / intensité / facteurs déclenchants / retentissement
+
+## Présentation et comportement <!-- urgence suivi phrase -->
+- Comportement : calme / agité(e) / coopérant(e) / non coopérant(e)
+- Présentation
+    - âge apparent
+    - corpulence
+    - tenue : adaptée / négligée / excentrique / bizarre
+    - (hygiène) : hygiène corporelle correcte / incurie
+    - maquillage ou parure inhabituels
+    - cicatrices visibles
+- Vigilance et orientation
+    - (vigilance) : vigilance normale / obnubilation / confusion
+    - (orientation) : orientation temporo-spatiale conservée / désorientation temporelle / désorientation spatiale / désorientation personnelle
+- Contact : bon / syntone <!-- non --> / familier / distant / froid / méfiant / hostile / opposant / ludique / théâtral / séducteur / perplexe / fuyant
+    - regard : soutenu / fuyant / fixe / absent / scrutateur
+    - (mimique) : mimique expressive / hypomimie / amimie / hypermimie / paramimie / mimique discordante
+    - attitude : coopérante / réticente / revendicatrice / passive / agitée / d'écoute (semble entendre des voix)
+- Psychomotricité : normale / akathisie / tremblements / stéréotypies / maniérisme / bizarreries / tics
+    - ralentissement psychomoteur : observé / ressenti / latence des réponses / bradykinésie
+    - agitation : motrice / verbale / déambulation / impossibilité de rester assis / agressivité
+    - catatonie : stupeur / catalepsie / flexibilité cireuse / négativisme / mutisme / échopraxie / écholalie / opposition
+
+## Langage et pensée <!-- urgence suivi phrase -->
+- Discours : spontané / pauvre (réponses brèves) / informatif / cohérent / incohérent / centré sur un thème / hors sujet
+    - (débit) : débit normal / logorrhée / débit accéléré / débit ralenti / bradyphémie / pauses prolongées / mutisme / mussitation
+    - volume : normal / fort / faible / chuchoté / variable
+    - (prosodie) : prosodie normale / prosodie monocorde / aprosodie / prosodie emphatique, théâtrale
+    - (articulation) : articulation normale / dysarthrie / bégaiement / bredouillement
+    - (langage) : néologismes / paralogismes / schizophasie / écholalie / verbigération / persévérations / pragmatique du langage altérée (compréhension littérale) / pédanterie, langage maniéré
+- Cours de la pensée : normal / tachypsychie / bradypsychie / fuite des idées / coq-à-l'âne / diffluence / digressions / perd le fil / barrages / fading / relâchement des associations / pensée circonstanciée / persévération / ruminations / pauvreté idéique (alogie)
+- Contenu de la pensée : préoccupations principales / idées de dévalorisation / idées de culpabilité / idées d'incurabilité / idées de ruine / idées de mort / idées de grandeur / idées de référence / idées obsédantes / idée surinvestie / phobies
+
+## Thymie <!-- urgence suivi phrase -->
+- Humeur : euthymique / triste / dépressive / exaltée / expansive / irritable / dysphorique / labile / anxieuse / variation nycthémérale
+- Émotion dominante dans la journée
+- Tristesse : TOUJOURS coter sur 0/10 <!-- 0 = aucune tristesse, 10 = la pire tristesse imaginable ; noter la cote donnée par le patient. -->
+- Affectivité : implication émotionnelle / adaptée au discours / émoussement affectif / anesthésie affective / hyperesthésie affective / labilité émotionnelle / incontinence émotionnelle / discordance / ambivalence / alexithymie
+    - pleurs <!-- préciser durée, fréquence, contexte -->
+- Symptômes dépressifs : humeur triste / anhédonie / aboulie / apragmatisme / clinophilie / asthénie / troubles de la concentration / ralentissement / culpabilité / dévalorisation / désespoir / idées de mort / troubles du sommeil / troubles de l'appétit / baisse de la libido / repli social
+    - caractéristiques : mélancoliques / atypiques (hypersomnie, hyperphagie, sensibilité au rejet) / psychotiques / saisonnières / mixtes
+- Symptômes maniaques ou hypomaniaques : réduction du besoin de sommeil sans fatigue / exaltation / irritabilité / logorrhée / tachypsychie / fuite des idées / distractibilité / hyperactivité orientée vers un but / projets multiples / dépenses / familiarité / idées de grandeur / épisodes passés de ce type, même brefs (quelques jours)
+    - désinhibition : sexuelle / sociale / verbale / conduites à risque
+
+### Suicidologie <!-- urgence suivi -->
 - Idées suicidaires <!-- en l'absence d'idées suicidaires : « négatif », les questions détaillées restent masquées -->
     - caractéristiques : fréquence / intensité / dernière fois / moyen envisagé / scénario / date prévue / participation émotionnelle / ambivalence
     - en a parlé : à qui / quand
@@ -560,6 +604,7 @@ mixte : épisode associant symptômes dépressifs et maniaques (agitation, tachy
 - Accès aux moyens létaux : arme à feu au domicile / stock de médicaments / accès à un lieu en hauteur / voie ferrée / mesures de mise en sécurité possibles avec l'entourage
     - stock de médicaments : qui détient le traitement / délivrance fractionnée / stock ancien à rapporter en pharmacie
 - Facteurs protecteurs : enfants / animaux / projets / croyances religieuses ou morales / entourage soutenant / alliance thérapeutique / ce qui l'a retenu(e) jusqu'ici
+
 <!-- glossaire
 RUD : évaluation du risque (facteurs de risque), de l'urgence (scénario, date, moyen, imminence) et de la dangerosité (létalité et accessibilité du moyen) suicidaires
 scénario : plan précis (où, quand, comment) ; un scénario élaboré signe une urgence suicidaire élevée
@@ -571,49 +616,14 @@ délivrance fractionnée : délivrance du traitement en pharmacie pour quelques 
 alliance thérapeutique : qualité du lien de confiance et de collaboration entre le patient et les soignants
 -->
 
-## Évaluation clinique <!-- urgence suivi phrase -->
-- Systématiquement pour chaque symptôme : date de début / récurrence / intensité / facteurs déclenchants / retentissement
-- Comportement : calme / agité(e) / coopérant(e) / non coopérant(e)
-- Présentation
-    - âge apparent
-    - corpulence
-    - tenue : adaptée / négligée / excentrique / bizarre
-    - (hygiène) : hygiène corporelle correcte / incurie
-    - maquillage ou parure inhabituels
-    - cicatrices visibles
-- Vigilance et orientation
-    - (vigilance) : vigilance normale / obnubilation / confusion
-    - (orientation) : orientation temporo-spatiale conservée / désorientation temporelle / désorientation spatiale / désorientation personnelle
-- Contact : bon / syntone <!-- non --> / familier / distant / froid / méfiant / hostile / opposant / ludique / théâtral / séducteur / perplexe / fuyant
-    - regard : soutenu / fuyant / fixe / absent / scrutateur
-    - (mimique) : mimique expressive / hypomimie / amimie / hypermimie / paramimie / mimique discordante
-    - attitude : coopérante / réticente / revendicatrice / passive / agitée / d'écoute (semble entendre des voix)
-- Psychomotricité : normale / akathisie / tremblements / stéréotypies / maniérisme / bizarreries / tics
-    - ralentissement psychomoteur : observé / ressenti / latence des réponses / bradykinésie
-    - agitation : motrice / verbale / déambulation / impossibilité de rester assis / agressivité
-    - catatonie : stupeur / catalepsie / flexibilité cireuse / négativisme / mutisme / échopraxie / écholalie / opposition
-- Discours : spontané / pauvre (réponses brèves) / informatif / cohérent / incohérent / centré sur un thème / hors sujet
-    - (débit) : débit normal / logorrhée / débit accéléré / débit ralenti / bradyphémie / pauses prolongées / mutisme / mussitation
-    - volume : normal / fort / faible / chuchoté / variable
-    - (prosodie) : prosodie normale / prosodie monocorde / aprosodie / prosodie emphatique, théâtrale
-    - (articulation) : articulation normale / dysarthrie / bégaiement / bredouillement
-    - (langage) : néologismes / paralogismes / schizophasie / écholalie / verbigération / persévérations / pragmatique du langage altérée (compréhension littérale) / pédanterie, langage maniéré
-- Cours de la pensée : normal / tachypsychie / bradypsychie / fuite des idées / coq-à-l'âne / diffluence / digressions / perd le fil / barrages / fading / relâchement des associations / pensée circonstanciée / persévération / ruminations / pauvreté idéique (alogie)
-- Contenu de la pensée : préoccupations principales / idées de dévalorisation / idées de culpabilité / idées d'incurabilité / idées de ruine / idées de mort / idées de grandeur / idées de référence / idées obsédantes / idée surinvestie / phobies
-- Humeur : euthymique / triste / dépressive / exaltée / expansive / irritable / dysphorique / labile / anxieuse / variation nycthémérale
-- Émotion dominante dans la journée
-- Tristesse : TOUJOURS coter sur 0/10 <!-- 0 = aucune tristesse, 10 = la pire tristesse imaginable ; noter la cote donnée par le patient. -->
-- Affectivité : implication émotionnelle / adaptée au discours / émoussement affectif / anesthésie affective / hyperesthésie affective / labilité émotionnelle / incontinence émotionnelle / discordance / ambivalence / alexithymie
-    - pleurs <!-- préciser durée, fréquence, contexte -->
-- Symptômes dépressifs : humeur triste / anhédonie / aboulie / apragmatisme / clinophilie / asthénie / troubles de la concentration / ralentissement / culpabilité / dévalorisation / désespoir / idées de mort / troubles du sommeil / troubles de l'appétit / baisse de la libido / repli social
-    - caractéristiques : mélancoliques / atypiques (hypersomnie, hyperphagie, sensibilité au rejet) / psychotiques / saisonnières / mixtes
-- Symptômes maniaques ou hypomaniaques : réduction du besoin de sommeil sans fatigue / exaltation / irritabilité / logorrhée / tachypsychie / fuite des idées / distractibilité / hyperactivité orientée vers un but / projets multiples / dépenses / familiarité / idées de grandeur / épisodes passés de ce type, même brefs (quelques jours)
-    - désinhibition : sexuelle / sociale / verbale / conduites à risque
+## Anxiété <!-- urgence suivi phrase -->
 - Anxiété : anticipatoire / généralisée / évitement
     - psychique : inquiétudes / appréhension / tension / soucis incontrôlables
     - somatique : palpitations / oppression thoracique / sueurs / tremblements / troubles digestifs / sensation de boule dans la gorge
     - attaques de panique : peur de mourir ou de devenir fou / anticipation anxieuse <!-- préciser fréquence, durée, dernière crise, symptômes -->
     - phobies : sociale / spécifique (laquelle) / agoraphobie
+
+## Sphère psychotique <!-- urgence suivi phrase -->
 - Symptômes délirants : adhésion / participation émotionnelle / ancienneté / accessible à la critique <!-- non --> / conduites induites par le délire / extension
     - thème : persécution / préjudice / grandeur / érotomanie / jalousie / mystique / hypocondriaque / filiation / référence / influence / ruine / culpabilité / négation d'organe
     - mécanisme : interprétatif / intuitif / imaginatif / hallucinatoire
@@ -625,6 +635,8 @@ alliance thérapeutique : qualité du lien de confiance et de collaboration entr
     - (survenue) : hypnagogiques / hypnopompiques / à tout moment
 - Symptômes négatifs : émoussement affectif / alogie / aboulie / apragmatisme / anhédonie / retrait social / incurie
 - Dissociation : déréalisation / dépersonnalisation / amnésie dissociative / absences / fugue dissociative / contexte déclenchant
+
+## Comportements et fonctionnement <!-- urgence suivi phrase -->
 - Obsessions et compulsions (TOC) : temps passé par jour / résistance / caractère égodystone / insight / retentissement
     - obsessions : contamination / doute / symétrie, ordre / pensées intrusives agressives / sexuelles / religieuses / superstitieuses
     - compulsions : lavage / vérification / rangement / comptage / rituels mentaux / réassurance demandée à l'entourage
@@ -633,6 +645,7 @@ alliance thérapeutique : qualité du lien de confiance et de collaboration entr
 - Fonctions instinctuelles : sommeil (voir « Sommeil ») / appétit (voir « Alimentation ») / libido / sphincters
 - Jugement et insight : conscience des troubles / critique des symptômes / adhésion aux soins / demande d'aide / anosognosie / déni
 - Rupture dans le fonctionnement : par rapport à l'état antérieur / depuis quand / domaines touchés (scolaire, professionnel, social)
+
 <!-- glossaire
 incurie : abandon des soins de base (hygiène, alimentation, logement), fréquent dans la dépression sévère, la schizophrénie, la démence
 obnubilation : baisse légère de la vigilance, le patient est ralenti, peu attentif, comme « dans le brouillard »
